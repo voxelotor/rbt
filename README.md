@@ -1,4 +1,4 @@
-# rbt
+# RBT
 
 echipa: 
 Ciobanu Iustina
