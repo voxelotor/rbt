@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="services_pkg" type="move_triangle_client.py" name="diffbot_make_triangle" output="screen" />
+</launch>
