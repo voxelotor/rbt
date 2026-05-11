@@ -1,9 +1,0 @@
-<launch>
-    <!-- 
-        pkg: The name of your package
-        type: The name of the python file (must be executable)
-        name: The name you want the node to have when it runs
-        output: "screen" prints the python logs to your terminal
-    -->
-    <node pkg="services_pkg" type="move_hexagon.py" name="turtlebot_make_hexagon" output="screen" />
-</launch>
